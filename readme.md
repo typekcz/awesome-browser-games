@@ -13,6 +13,7 @@ All you need is a browser. Just click and play these games without any distracti
 ## Singleplayer
 
 - [2 Minute Drill](https://2mindrillgame.org/) - `Sports` `Strategy` `Daily` - Take over a real NFL ending: call plays and manage the clock.
+- [3x3eggs: Tidebird Island](https://play.3x3eggs.com/?lang=en) `Adventure` `3D` - Steal eggs from guarded nests and hatch island animals.
 - [aipoker.bot](https://aipoker.bot/) - `Card` `Strategy` - Poker against LLMs and classic bots, each move with the model's reason.
 - [Arrow Puzzle](https://arrowpuzzle.app/) - `Puzzle` `Logic` `Casual` - Trace curved paths and clear every arrow in the right order.
 - [CheckersClub](https://checkersclub.com/bots) - `Board` `Strategy` `Turn-Based` - Play draughts against the computer.
