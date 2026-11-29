@@ -28,6 +28,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [Hangman](https://cv.cm/en/hangman/) - `Word` `Puzzle` `Casual` - Guess the word in English, Spanish or Indonesian, or set one for a friend.
 - [Higher Lower](https://playhigherlower.com/play) - `Trivia` `Estimation` - Choose a topic and guess which item has the higher value.
 - [Ink Side Down](https://arkai.win/games/ink-side-down/) - `Puzzle` `Logic` `Daily` - Roll a cube whose inked side prints the square beneath it.
+- [Krillion Unlimited Practice Mode](https://minigamedaily.com/krillion-unlimited) - `Trivia` `Daily` - 25s rarity trivia: score rare valid answers.
 - [LemmingsJS](https://lemmingsjs.oklemenz.de/) - `Puzzle` `Strategy` `Real-Time` - Guide lemmings through obstacles to reach an exit.
 - [Lie of Sight](https://lieofsight.com/) - `Puzzle` `Logic` `Daily` - Each say what they saw in a room, and one of them is lying.
 - [Meowdoku](https://playmeowdoku.com) - `Puzzle` `Logic` - Blends Sudoku-style placement with Minesweeper-like deduction.
