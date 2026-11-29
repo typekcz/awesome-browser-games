@@ -47,6 +47,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [Whenabouts](https://www.scalargame.com/whenabouts) - `Trivia` `History` `Daily` - Place five historical events on the year you think each happened.
 - [Wikle](https://www.wikle.io/) - `Trivia` `Daily` - Race between Wikipedia articles using only the links inside each one.
 - [WordleLike](https://wordlelike.com/) - `Puzzle` `Word` `Casual` - Daily games: Wordle, Word Hurdle, Mini Crossword, Word Search, Anagram.
+- [ClassBlitz](https://classblitz.com/) - Free instant-play HTML5 browser games built for Chromebooks and quick desktop sessions without downloads.
 
 ## Multiplayer
 
