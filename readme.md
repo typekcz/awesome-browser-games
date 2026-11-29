@@ -39,9 +39,11 @@ All you need is a browser. Just click and play these games without any distracti
 - [Pixel Dungeon](https://gnojus.github.io/pixel-dungeon-gdx/) - `Roguelike` `Turn-Based` `Dungeon crawler` `RPG` - Explore dungeon, collect items, fight monsters.
 - [PokéBonk](https://pokebonk.info/) - `Roguelike` `Survivor` `Fan game` - Fan Pokémon survivor playable in-browser with wiki tools.
 - [Rarest Answer](https://rarestanswer.com/?ref=awesome-browser-games) - `Trivia` `Daily` - Name the correct answer nobody else gives; rarer answers score more.
+- [Rungle](https://hoanghoang290393.github.io/pocketfair/daily-word-ladder/) - `Word` `Puzzle` `Daily` - Change one letter at a time to climb from the start word to the target.
 - [Saltwind](https://goblinarcade.com/play/saltwind) - `Trading` `Strategy` `Simulation` - Sail between ports: buy low, sell high and refit your ship.
 - [Scalar](https://www.scalargame.com/scalar) - `Puzzle` `Geography` `Daily` - Deduce the mystery country from distance, area and population clues.
 - [SnakeRank](https://snakerank.app/) - `Arcade` `Casual` - Classic Snake; every run backs an indie app you pick.
+- [Sumtrail](https://hoanghoang290393.github.io/pocketfair/daily-sum-path/) - `Puzzle` `Math` `Daily` - Walk the number grid so your path adds up to the day's target.
 - [Tectonic](https://www.scalargame.com/tectonic) - `Puzzle` `Geography` `Daily` - Place each country beside its neighbours to build a 3D globe.
 - [Thornreach](https://goblinarcade.com/play/thornreach) - `Strategy` `Real-Time` `Medieval` - Rise from landless knight to ruler: recruit, battle and siege.
 - [Whenabouts](https://www.scalargame.com/whenabouts) - `Trivia` `History` `Daily` - Place five historical events on the year you think each happened.
