@@ -42,6 +42,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [Saltwind](https://goblinarcade.com/play/saltwind) - `Trading` `Strategy` `Simulation` - Sail between ports: buy low, sell high and refit your ship.
 - [Scalar](https://www.scalargame.com/scalar) - `Puzzle` `Geography` `Daily` - Deduce the mystery country from distance, area and population clues.
 - [SnakeRank](https://snakerank.app/) - `Arcade` `Casual` - Classic Snake; every run backs an indie app you pick.
+- [Starforge Survivors](https://starforge-survivors.com/) - `Action` `Roguelite` `Survivor` - Sci-fi auto-shooter arena survivor with gear forging and endless waves.
 - [Tectonic](https://www.scalargame.com/tectonic) - `Puzzle` `Geography` `Daily` - Place each country beside its neighbours to build a 3D globe.
 - [Thornreach](https://goblinarcade.com/play/thornreach) - `Strategy` `Real-Time` `Medieval` - Rise from landless knight to ruler: recruit, battle and siege.
 - [Whenabouts](https://www.scalargame.com/whenabouts) - `Trivia` `History` `Daily` - Place five historical events on the year you think each happened.
